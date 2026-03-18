@@ -1,0 +1,8 @@
+flask
+gunicorn
+groq
+google-auth
+google-auth-oauthlib
+google-api-python-client
+python-dotenv
+requests
